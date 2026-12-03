@@ -1,0 +1,6 @@
+{
+  "name": "web-moba",
+  "compatibility_date": "2026-12-03",
+  "assets": { "directory": "." },
+  "routes": [{ "pattern": "web-moba.c0uki.com", "custom_domain": true }]
+}
